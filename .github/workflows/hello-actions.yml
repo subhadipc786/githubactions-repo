@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch: 
 
 jobs:
   say-hello:
@@ -11,3 +12,9 @@ jobs:
     steps:
       - name: Print a message
         run: echo "Hello from GitHub Actions"
+
+      - name: Show environment
+        run: |
+          uname -a
+          whoami
+          pwd
